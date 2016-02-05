@@ -2,4 +2,4 @@ Welcome to the wai-eval-tools wiki!
 
 ## Changelog
 
-- [1.1 Changelog](changelog1dot1)
+- [1.1 Changelog](Changelog-for-Version-1.1)
